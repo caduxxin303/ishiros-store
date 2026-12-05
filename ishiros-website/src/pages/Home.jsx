@@ -1,7 +1,9 @@
+import styles from "./Home.module.css"
+
 export default function Home() {
   return(
-    <div>
+    <main className={styles.home}>
       <p>just checking</p>
-    </div>
+    </main>
   )
 }
